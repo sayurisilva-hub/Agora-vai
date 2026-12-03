@@ -1,0 +1,10 @@
+{
+  "name": "geladeira-do-livro",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"cd ptas-api && npm run dev\" \"cd ptac-front && npm run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

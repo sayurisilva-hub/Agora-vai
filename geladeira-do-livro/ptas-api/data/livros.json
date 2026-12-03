@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1",
+    "titulo": "O Pequeno Príncipe",
+    "autor": "Antoine de Saint-Exupéry",
+    "categoria": "Infantil",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "id": "2",
+    "titulo": "Dom Casmurro",
+    "autor": "Machado de Assis",
+    "categoria": "Clássico",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "id": "3",
+    "titulo": "O Alquimista",
+    "autor": "Paulo Coelho",
+    "categoria": "Ficção",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "id": "4",
+    "titulo": "Harry Potter e a Pedra Filosofal",
+    "autor": "J.K. Rowling",
+    "categoria": "Fantasia",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "id": "5",
+    "titulo": "A Menina que Roubava Livros",
+    "autor": "Markus Zusak",
+    "categoria": "Drama",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "id": "6",
+    "titulo": "O Senhor dos Anéis",
+    "autor": "J.R.R. Tolkien",
+    "categoria": "Fantasia Épica",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "id": "7",
+    "titulo": "Capitães da Areia",
+    "autor": "Jorge Amado",
+    "categoria": "Literatura Brasileira",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "id": "8",
+    "titulo": "1984",
+    "autor": "George Orwell",
+    "categoria": "Distopia",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "deletedAt": null
+  },
+  {
+    "id": "9",
+    "titulo": "A Revolução dos Bichos",
+    "autor": "George ",
+    "categoria": "Fábula Política",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T18:36:02.364Z",
+    "deletedAt": "2026-12-03T18:36:09.537Z"
+  },
+  {
+    "id": "10",
+    "titulo": "Memórias Póstumas de Brás Cubas",
+    "autor": "Machado ",
+    "categoria": "Clássico",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T18:30:45.713Z",
+    "deletedAt": null
+  },
+  {
+    "id": "11",
+    "titulo": "o mundo ",
+    "autor": "sayuri ",
+    "categoria": "infantil",
+    "createdAt": "2026-12-03T18:20:26.101Z",
+    "updatedAt": "2026-12-03T18:20:26.101Z",
+    "deletedAt": null
+  },
+  {
+    "id": "12",
+    "titulo": "O mundo ",
+    "autor": "sayuri ",
+    "categoria": "infantil",
+    "createdAt": "2026-12-03T18:30:05.714Z",
+    "updatedAt": "2026-12-03T18:30:05.714Z",
+    "deletedAt": null
+  }
+]
